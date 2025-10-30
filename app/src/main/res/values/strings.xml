@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">posttest_p4</string>
+    <string name="data_kewarganegaraan_indonesia">Data Kewarganegaraan Indonesia:</string>
+    <string name="edit_data_warga">Edit Data Warga</string>
+    <string name="nama_lengkap">Nama Lengkap</string>
+    <string name="nik">NIK</string>
+    <string name="kabupaten">Kabupaten</string>
+    <string name="kecamatan">Kecamatan</string>
+    <string name="desa">Desa</string>
+    <string name="rt">RT</string>
+    <string name="rw">RW</string>
+    <string name="update_data">Update Data</string>
+    <string name="hapus_data">Hapus Data</string>
+    <string name="nama_lengkap_main">Nama Lengkap</string>
+    <string name="nik_main">NIK</string>
+    <string name="kabupaten_main">Kabupaten</string>
+    <string name="kecamatan_main">Kecamatan</string>
+    <string name="desa_main">Desa</string>
+    <string name="rt_main">RT</string>
+    <string name="rw_main">RW</string>
+    <string name="jenis_kelamin__main">Jenis Kelamin:</string>
+    <string name="laki_laki__main">Laki-Laki</string>
+    <string name="perempuan__main">Perempuan</string>
+    <string name="status_pernikahan__main">Status Pernikahan:</string>
+    <string name="simpan_data">Simpan Data</string>
+    <string name="reset_data">Reset Data</string>
+    <string name="daftar_warga_negara">Daftar Warga Negara:</string>
+</resources>
